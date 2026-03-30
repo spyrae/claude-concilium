@@ -273,3 +273,8 @@ See [docs/customization.md](docs/customization.md) for:
 ## License
 
 MIT
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/spyrae-claude-concilium).
+
