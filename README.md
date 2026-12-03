@@ -270,6 +270,11 @@ See [docs/customization.md](docs/customization.md) for:
 - Smoke test suite
 - Docker support
 
+## Articles
+
+- [Claude Concilium: multi-model code review without fake consensus](https://futurecraft.pro/blog/claude-concilium-multi-agent-code-review/): Multi-model code review without fake consensus: how Concilium is built and where it helps.
+- In Russian: [Claude Concilium: code review без ложного консенсуса](https://futurecraft.pro/ru/blog/claude-concilium-multi-agent-code-review/)
+
 ## License
 
 MIT
